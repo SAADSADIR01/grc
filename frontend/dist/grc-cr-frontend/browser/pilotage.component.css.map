@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": ["src/app/features/admin/pilotage/pilotage.component.scss"],
+  "sourcesContent": [".stats-grid {\n  display: grid;\n  grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));\n  gap: 16px;\n  margin-top: 24px;\n}\n\n.stat-card {\n  background: var(--card);\n  border: 1px solid rgba(255,255,255,0.08);\n  border-radius: 10px;\n  padding: 20px;\n  text-align: center;\n\n  &.success { border-color: rgba(39,174,96,0.4); }\n  &.warning { border-color: rgba(243,156,18,0.4); }\n  &.danger  { border-color: rgba(231,76,60,0.4); }\n  &.info    { border-color: rgba(52,152,219,0.4); }\n}\n\n.stat-value {\n  font-size: 2.5rem;\n  font-weight: 700;\n  color: var(--accent);\n}\n\n.stat-label {\n  font-size: 0.85rem;\n  color: rgba(255,255,255,0.6);\n  margin-top: 4px;\n}\n"],
+  "mappings": ";AAAA,CAAA;AACE,WAAA;AACA,yBAAA,OAAA,SAAA,EAAA,OAAA,KAAA,EAAA;AACA,OAAA;AACA,cAAA;;AAGF,CAAA;AACE,cAAA,IAAA;AACA,UAAA,IAAA,MAAA,KAAA,GAAA,EAAA,GAAA,EAAA,GAAA,EAAA;AACA,iBAAA;AACA,WAAA;AACA,cAAA;;AAEA,CAPF,SAOE,CAAA;AAAY,gBAAA,KAAA,EAAA,EAAA,GAAA,EAAA,EAAA,EAAA;;AACZ,CARF,SAQE,CAAA;AAAY,gBAAA,KAAA,GAAA,EAAA,GAAA,EAAA,EAAA,EAAA;;AACZ,CATF,SASE,CAAA;AAAY,gBAAA,KAAA,GAAA,EAAA,EAAA,EAAA,EAAA,EAAA;;AACZ,CAVF,SAUE,CAAA;AAAY,gBAAA,KAAA,EAAA,EAAA,GAAA,EAAA,GAAA,EAAA;;AAGd,CAAA;AACE,aAAA;AACA,eAAA;AACA,SAAA,IAAA;;AAGF,CAAA;AACE,aAAA;AACA,SAAA,KAAA,GAAA,EAAA,GAAA,EAAA,GAAA,EAAA;AACA,cAAA;;",
+  "names": []
+}

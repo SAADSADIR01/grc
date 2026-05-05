@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": ["angular:styles/component:css;f6ba5e673a0df281686321536b17c72fb70e3496dfd46370d954fd55f1d5312a;C:/Users/SAAD/Desktop/GRC_CR/frontend/src/app/features/charge/tiers-search/tiers-search.component.ts"],
+  "sourcesContent": ["\n    .search-bar { display: grid; grid-template-columns: 1fr 220px auto; gap: 12px; margin-bottom: 24px; }\n    .tiers-table { width: 100%; border-collapse: collapse; }\n    .tiers-table th, .tiers-table td { border-bottom: 1px solid rgba(255,255,255,0.1); padding: 10px; text-align: left; }\n    .btn-sm { padding: 4px 10px; font-size: 0.8rem; }\n    .empty { color: rgba(255,255,255,0.4); text-align: center; padding: 32px; }\n  "],
+  "mappings": ";AACI,CAAC;AAAa,WAAS;AAAM,yBAAuB,IAAI,MAAM;AAAM,OAAK;AAAM,iBAAe;AAAM;AACpG,CAAC;AAAc,SAAO;AAAM,mBAAiB;AAAU;AACvD,CADC,YACY;AAAI,CADhB,YAC6B;AAAK,iBAAe,IAAI,MAAM,KAAK,GAAG,EAAC,GAAG,EAAC,GAAG,EAAC;AAAM,WAAS;AAAM,cAAY;AAAM;AACpH,CAAC;AAAS,WAAS,IAAI;AAAM,aAAW;AAAQ;AAChD,CAAC;AAAQ,SAAO,KAAK,GAAG,EAAC,GAAG,EAAC,GAAG,EAAC;AAAM,cAAY;AAAQ,WAAS;AAAM;",
+  "names": []
+}

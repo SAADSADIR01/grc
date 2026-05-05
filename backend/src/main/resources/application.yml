@@ -1,0 +1,41 @@
+server:
+  port: 8081
+
+spring:
+  datasource:
+    url: jdbc:oracle:thin:@localhost:1521:XE
+    username: system
+    password: Saad2004
+    driver-class-name: oracle.jdbc.OracleDriver
+    hikari:
+      auto-commit: true
+
+  jpa:
+    database-platform: org.hibernate.dialect.OracleDialect
+    show-sql: true
+    hibernate:
+      ddl-auto: update
+    properties:
+      hibernate:
+        connection:
+          autocommit: true
+        # Les propriétés de cache ont été déplacées ici avec la bonne syntaxe YAML
+        cache:
+          use_second_level_cache: false
+          use_query_cache: false
+
+  security:
+    oauth2:
+      resourceserver:
+        jwt:
+          issuer-uri: http://localhost:8080/realms/grc-cr
+
+  main:
+    allow-circular-references: false
+
+keycloak:
+  admin:
+    url: http://localhost:8080
+    realm: grc-cr
+    client-id: backend-admin
+    client-secret: Z6vTyQHZ7XYuV6kDaHc0iKynZbtlsiRq

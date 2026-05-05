@@ -1,0 +1,31 @@
+<nav class="sidebar" [class.collapsed]="collapsed">
+  <div class="sidebar-header">
+    <div class="logo" *ngIf="!collapsed">
+      <span class="logo-text">GRC<span class="accent">CR</span></span>
+    </div>
+    <button class="toggle-btn" (click)="toggle()">
+      {{ collapsed ? '▶' : '◀' }}
+    </button>
+  </div>
+
+  <div class="sidebar-role" *ngIf="!collapsed">
+    <span class="role-badge">{{ roles.join(' / ') || role }}</span>
+  </div>
+
+  <ul class="menu">
+    <li *ngFor="let item of menuItems"
+        class="menu-item"
+        [class.active]="isActive(item.route)"
+        (click)="navigate(item.route)">
+      <span class="icon">{{ item.icon }}</span>
+      <span class="label" *ngIf="!collapsed">{{ item.label }}</span>
+    </li>
+  </ul>
+
+  <div class="sidebar-footer">
+    <div class="menu-item logout" (click)="logout()">
+      <span class="icon">🚪</span>
+      <span class="label" *ngIf="!collapsed">Déconnexion</span>
+    </div>
+  </div>
+</nav>

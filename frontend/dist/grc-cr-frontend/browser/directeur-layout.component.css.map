@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": ["angular:styles/component:css;e3ef075284bc2ea64320d0fbd814a46cd0fca9ff7a446dce2947bf778966110d;C:/Users/SAAD/Desktop/GRC_CR/frontend/src/app/features/directeur/directeur-layout.component.ts"],
+  "sourcesContent": ["\n    .app-shell { display: flex; min-height: 100vh; background: var(--bg, #1a1a2e); }\n    .main-content { flex: 1; padding: 24px; overflow-y: auto; }\n  "],
+  "mappings": ";AACI,CAAC;AAAY,WAAS;AAAM,cAAY;AAAO,cAAY,IAAI,IAAI,EAAE;AAAU;AAC/E,CAAC;AAAe,QAAM;AAAG,WAAS;AAAM,cAAY;AAAM;",
+  "names": []
+}

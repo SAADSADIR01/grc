@@ -1,0 +1,46 @@
+<div class="table-wrapper">
+  <div class="loading-overlay" *ngIf="loading">
+    <div class="spinner"></div>
+  </div>
+
+  <table>
+    <thead>
+      <tr>
+        <th *ngFor="let col of columns">{{ col.label }}</th>
+        <th *ngIf="actions.length > 0">Actions</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr *ngIf="!loading && data.length === 0">
+        <td [attr.colspan]="columns.length + (actions.length ? 1 : 0)" class="empty-cell">
+          {{ emptyMessage }}
+        </td>
+      </tr>
+      <tr *ngFor="let row of data">
+        <td *ngFor="let col of columns">
+          <ng-container [ngSwitch]="col.type">
+            <span *ngSwitchCase="'badge'"
+                  class="badge" [ngClass]="getBadgeClass(getCellValue(row, col.key))">
+              {{ getCellValue(row, col.key) }}
+            </span>
+            <span *ngSwitchCase="'date'">
+              {{ $any(getCellValue(row, col.key)) | date:'dd/MM/yyyy' }}
+            </span>
+            <span *ngSwitchDefault>{{ getCellValue(row, col.key) }}</span>
+          </ng-container>
+        </td>
+        <td *ngIf="actions.length > 0" class="actions-cell">
+          <ng-container *ngFor="let action of actions">
+            <button *ngIf="isActionVisible(action, row)"
+                    class="action-btn"
+                    [ngClass]="action.class || 'btn-primary'"
+                    (click)="onAction(action.label, row)"
+                    [title]="action.label">
+              {{ action.icon }}
+            </button>
+          </ng-container>
+        </td>
+      </tr>
+    </tbody>
+  </table>
+</div>

@@ -1,0 +1,29 @@
+<div class="page">
+  <div class="page-header">
+    <h2>Tous les Rendez-vous</h2>
+    <button class="btn btn-secondary" (click)="loadData()">🔄 Actualiser</button>
+  </div>
+
+  <app-table
+    [columns]="columns"
+    [data]="tableData"
+    [actions]="actions"
+    [loading]="loading"
+    emptyMessage="Aucun rendez-vous trouvé"
+    (actionClick)="onAction($event)">
+  </app-table>
+
+  <app-modal title="Réaffecter le RDV" [show]="showReassignModal" (closeModal)="showReassignModal = false">
+    <div class="form-group">
+      <label>Choisir un collaborateur</label>
+      <select [(ngModel)]="selectedUserId" class="form-control">
+        <option [ngValue]="null">-- Sélectionner --</option>
+        <option *ngFor="let u of users" [value]="u.id">{{ u.nom }} {{ u.prenom }} ({{ u.username }})</option>
+      </select>
+    </div>
+    <div class="modal-actions">
+      <button class="btn btn-danger" (click)="showReassignModal = false">Annuler</button>
+      <button class="btn btn-primary" (click)="reassign()">Confirmer</button>
+    </div>
+  </app-modal>
+</div>

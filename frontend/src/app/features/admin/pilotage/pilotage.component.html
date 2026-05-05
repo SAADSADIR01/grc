@@ -1,0 +1,33 @@
+<div class="page">
+  <div class="page-header">
+    <h2>Pilotage & Extraction</h2>
+    <button class="btn btn-success" (click)="exportExcel()">📥 Exporter Excel</button>
+  </div>
+
+  <div class="stats-grid">
+    <div class="stat-card">
+      <div class="stat-value">{{ totalRdv }}</div>
+      <div class="stat-label">Total RDV</div>
+    </div>
+    <div class="stat-card success">
+      <div class="stat-value">{{ rdvValide }}</div>
+      <div class="stat-label">RDV Valides</div>
+    </div>
+    <div class="stat-card warning">
+      <div class="stat-value">{{ rdvExpire }}</div>
+      <div class="stat-label">RDV Expirés</div>
+    </div>
+    <div class="stat-card danger">
+      <div class="stat-value">{{ rdvAnnule }}</div>
+      <div class="stat-label">RDV Annulés</div>
+    </div>
+    <div class="stat-card info">
+      <div class="stat-value">{{ crValide }}</div>
+      <div class="stat-label">CR Validés</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-value">{{ crEnCours }}</div>
+      <div class="stat-label">CR En cours</div>
+    </div>
+  </div>
+</div>

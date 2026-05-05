@@ -1,0 +1,28 @@
+<div class="page">
+  <div class="page-header"><h2>Paramètres</h2></div>
+
+  <div class="section">
+    <h3>Utilisateurs ({{ users.length }})</h3>
+    <div class="user-list">
+      <div class="user-item" *ngFor="let u of users">
+        <span class="user-name">{{ u.nom }} {{ u.prenom }}</span>
+        <span class="user-login">@{{ u.username }}</span>
+        <span class="badge" [class.badge-success]="u.enabled" [class.badge-danger]="!u.enabled">
+          {{ u.enabled ? 'Actif' : 'Inactif' }}
+        </span>
+        <span class="user-agence">{{ u.agence?.nom }}</span>
+        <span class="badge badge-info">{{ (u.roles || []).join(', ') }}</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="section">
+    <h3>Agences ({{ agences.length }})</h3>
+    <div class="agence-list">
+      <div class="agence-item" *ngFor="let a of agences">
+        <span class="agence-code">{{ a.code }}</span>
+        <span class="agence-nom">{{ a.nom }}</span>
+      </div>
+    </div>
+  </div>
+</div>
