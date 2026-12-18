@@ -1,33 +1,46 @@
-# GRC CR - Architecture MVC
+# Fullstack Application — MVC Architecture
 
-Ce projet est un squelette fullstack en architecture MVC.
+## Présentation
 
-## Backend - Spring Boot
+Ce projet est une application fullstack basée sur une architecture MVC, conçue pour garantir la modularité, la maintenabilité et la séparation des responsabilités.
 
-```text
-backend/src/main/java/com/grc/cr/
-  config/        Configuration technique: securite, Keycloak, datasource
-  controller/    Controllers REST
-  dto/           Objets de transfert reserves aux futurs contrats API
-  entity/        Entites JPA
-  repository/    Interfaces Spring Data JPA sans requetes personnalisees
-  service/       Services vides, reserves a la logique metier future
-    impl/        Implementations futures des services
-```
+## Technologies utilisées
 
-## Frontend - Angular
+- **Backend :** Java, Spring Boot, Spring Data JPA
+- **Frontend :** Angular, TypeScript
+- **Architecture :** MVC et REST API
+- **Gestion de versions :** Git et GitHub
+
+## Structure du projet
 
 ```text
-frontend/src/app/
-  core/          Auth, guards, interceptors, services transverses
-  shared/        Components et models partages
-  features/      Modules fonctionnels Angular
+project/
+├── backend/
+│   ├── config/
+│   ├── controller/
+│   ├── dto/
+│   ├── entity/
+│   ├── repository/
+│   └── service/
+├── frontend/
+│   ├── core/
+│   ├── shared/
+│   └── features/
+└── README.md
 ```
 
-## Contraintes
+## Objectifs techniques
 
-- Pas de logique metier
-- Pas de requetes SQL
-- Pas de methodes de service
-- Pas de validation
-- Pas de design UI
+- Séparation des responsabilités.
+- Architecture modulaire et évolutive.
+- Organisation structurée du code source.
+- Communication entre le frontend et le backend via des API REST.
+- Respect des bonnes pratiques de développement logiciel.
+
+## État du projet
+
+Projet en cours de développement.
+
+## Confidentialité
+
+Les configurations sensibles, les identifiants, les données métier et les informations propres à l'environnement de déploiement ne sont pas inclus dans ce document.
